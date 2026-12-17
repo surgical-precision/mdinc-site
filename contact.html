@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book now | MD Inc.</title>
+<meta name="description" content="Request an IV therapy appointment in Toronto, or contact MD Inc. about partnerships.">
+<meta name="claude:search" content="Draft rebuild of a Toronto mobile IV therapy and healthcare company's website, page: Book now | MD Inc.. Navy and medical-teal design with a treatment store, FAQ and a booking request form. Also called a business site or clinic site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><a class="logo" href="index.html"><img src="images/md-inc-logo.png" alt="MD Inc. home" width="300" height="214"></a><nav aria-label="Main"><a href="index.html">Home</a><a href="iv-therapy.html">IV Therapy</a><a href="store.html">Store</a><a href="corporate.html">Corporate</a><a href="technology.html">Technology</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html" aria-current="page" class="cta">Book now</a></nav></div></header>
+<main id="main">
+
+<section class="band"><div class="wrap">
+<h1>Request an appointment</h1>
+<p class="lead">Send us your details and we'll reply by email to confirm. You can also email <a href="mailto:contact@mdinc.icu">contact@mdinc.icu</a>.</p>
+<form id="booking-form" novalidate>
+<label>Full name<input id="name" name="name" required autocomplete="name"></label>
+<label>Email<input id="email" name="email" type="email" required autocomplete="email"></label>
+<label>Phone (optional)<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+<label>What are you interested in?<select id="service" name="service"><option value="essential-hydration">Essential Hydration</option><option value="recovery-infusion">Recovery Infusion</option><option value="multivitamin-infusion">Multivitamin Infusion</option><option value="myers-cocktail">Myers' Cocktail</option><option value="premium-infusion">Premium Infusion</option><option value="corporate">Corporate or group services</option><option value="partnership">Partnership or investment</option><option value="not-sure">Not sure yet</option></select></label>
+<label>Neighbourhood in Toronto<input id="location" name="location" autocomplete="address-level2"></label>
+<label>Preferred date<input id="date" name="date" type="date"></label>
+<label>Anything else we should know?<textarea id="message" name="message" rows="4"></textarea></label>
+<label class="hp" aria-hidden="true">Leave this empty<input id="website" name="website" tabindex="-1" autocomplete="off"></label>
+<button class="btn" type="submit">Send request</button>
+<p id="form-status" role="status"></p>
+</form>
+<p class="note">Please don't include medical history in this form. Your healthcare professional will go through it privately during your assessment.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+<div><span class="flogo"><img src="images/md-inc-logo.png" alt="MD Inc." width="300" height="214"></span><br><strong>Melius Dissident (MD) Inc.</strong><br>Healthcare. Innovation. Accessibility.<br>Toronto, Ontario, Canada</div>
+<div><a href="mailto:contact@mdinc.icu">contact@mdinc.icu</a><br><a href="contact.html">Request an appointment</a><br><a href="faq.html">Questions</a></div>
+<div>Our services are not for medical emergencies. If you have an emergency, call 911 or go to the nearest emergency department.<br>&copy; <span id="year">2026</span> Melius Dissident (MD) Inc.</div>
+</div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>
