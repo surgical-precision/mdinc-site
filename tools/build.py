@@ -243,4 +243,11 @@ page("contact.html", "Book now | MD Inc.", "Request an IV therapy appointment in
 <p class="note">Please don't include medical history in this form. Your healthcare professional will go through it privately during your assessment.</p>
 </div></section>''')
 
+page("404.html", "Page not found | MD Inc.", "This page could not be found.", '''
+<section class="band"><div class="wrap">
+<h1>Page not found</h1>
+<p class="lead">The page you're looking for isn't here. It may have moved when our website was rebuilt.</p>
+<a class="btn" href="index.html">Go to the home page</a>
+</div></section>''')
+
 print("written", sorted(p.name for p in out.glob("*.html")))
